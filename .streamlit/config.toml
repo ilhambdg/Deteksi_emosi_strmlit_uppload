@@ -1,0 +1,6 @@
+[server]
+maxUploadSize = 500        # MB — naikkan limit upload (default 200MB)
+maxMessageSize = 500       # MB — batas pesan WebSocket
+
+[runner]
+fastReruns = false         # nonaktifkan fast rerun agar tidak deepcopy besar
